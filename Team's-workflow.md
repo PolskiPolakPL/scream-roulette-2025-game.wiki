@@ -1,4 +1,5 @@
-# GitHub Branches
+# GitHub
+## Branches
 ![GitHub branches](https://github.com/user-attachments/assets/77ef4f06-d08f-46dc-9b87-82162e404e23)\
 The image above represents the branch layout of this repository. Each branch and their purpose are listed below:
 - **main** - The main branch of the repository. There is stored 'finished' product of our collaborative work. It's often used for releases and emergency backups. **No one** should work directly on it and make commits. Also, no other branches than 'Test' and 'preparation-backup' should be directly connected into this branch.
@@ -7,7 +8,7 @@ The image above represents the branch layout of this repository. Each branch and
 - **Dev-*name***/**Art-*name*** - A branch with group's prefix and the developer's name. This branch is assigned to a particular developer and only that developer may work on this branch. Also 'owner' of this branch can create branches from that branch if needed. This is very recomended.
 - **Asset-Dump** - A branch created especially for artists to 'dump' and test assets from third party sources. Do **NOT** merge anything with this branch.
 
-## TL;DR Table
+### TL;DR Table
 
 | branch's name | May Commit | May branch out | May Merge into |
 | ------------- | ---------- | -------------- | -------------- |
@@ -15,4 +16,18 @@ The image above represents the branch layout of this repository. Each branch and
 | Test          | **NO**     | EMERGENCY ONLY | Artists/Developers ONLY |
 | Developers/Artists | **NO**| EMERGENCY ONLY | YES            |
 | Dev/Art-*name* | YES       | YES            | YES            |
-| Asset Dump |   ???         |   **NO**       |   **NO**       |
+| Asset Dump |   YES         |   **NO**       |   **NO**       |
+
+## Commits & Pull Requests
+
+# Unity
+## Hierarchy
+![Hierarchia](https://github.com/user-attachments/assets/11230dda-6581-4c0f-a242-901d0b0bbbbc)\
+Image above represents a hierarchy structure of the project in Unity. Objects are grouped by categories shown in the image each separated with dotted lines. Do **NOT** change their `Transform` values or attach any components/scripts. Each object that belongs to their respective category should become their child. The descriptions of the categories are listed below:
+- **Setup** - Basic setup objects like: lighting, camera, player, etc.
+- **Systems** - Holder for any more advanced systems created by developers. (ex.: InputSystem, InteracrionSystem)
+- **Managers** - Contains any managers like for example 'GameManager'
+- **UI/Canvases** - Contains Canvases and UI related objects.
+- **Events** - For objects that have public Events attached as their primary use.
+- **Environments** - Any other object that create the scene. Most models and prefabs will go right there.
+- **Temporary** - Objects that are there for development purposes only and should be removed before building the game.
