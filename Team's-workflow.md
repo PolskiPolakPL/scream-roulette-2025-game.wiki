@@ -10,7 +10,7 @@ The image above represents the branch layout of this repository. Each branch and
 
 ### TL;DR Table
 
-| branch's name | May Commit | May branch out | May Merge into |
+| **branch's name** | **May Commit** | **May branch out** | **May Merge into** |
 | ------------- | ---------- | -------------- | -------------- |
 | main          | **NO**     | **NO**         | FROM TEST      |
 | Test          | **NO**     | EMERGENCY ONLY | Artists/Developers ONLY |
