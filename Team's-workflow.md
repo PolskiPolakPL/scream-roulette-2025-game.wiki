@@ -31,3 +31,16 @@ Image above represents a hierarchy structure of the project in Unity. Objects ar
 - **Events** - For objects that have public Events attached as their primary use.
 - **Environments** - Any other object that create the scene. Most models and prefabs will go right there.
 - **Temporary** - Objects that are there for development purposes only and should be removed before building the game.
+
+## Creating new Scene
+In order to create new scene with all basic setup prepared, you may follow these steps below.
+
+1. In upper left nvaigation panel go to `File > New Scene` or press **Ctrl+N**.
+![Zrzut ekranu 2025-02-14 203232](https://github.com/user-attachments/assets/d0c8c523-f5df-4ea5-9845-8a45006ff999)\
+
+2. From 'New Scene' window select 'Default Scene' and click 'Create'.
+![Zrzut ekranu 2025-02-14 203250](https://github.com/user-attachments/assets/775e3ac0-92c4-4cba-8357-73ed6aae305c)\
+
+3. On the new scene, press **Ctrl+S** Make sure you save it in 'Scenes' folder
+![Zrzut ekranu 2025-02-14 203941](https://github.com/user-attachments/assets/aa894ed5-1622-4379-9db4-f9e7bd1e1601)\
+
